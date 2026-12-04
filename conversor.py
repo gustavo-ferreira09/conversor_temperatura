@@ -1,8 +1,22 @@
 #fahrenreit para celsius 
 
-#menu de opções
+menu = """
+========================================
+       CONVERSOR DE TEMPERATURA
+========================================
+  [1] Celsius para Fahrenheit
+  [2] Fahrenheit para Celsius
+  [3] Kelvin para Celsius
+  [4] Celsius para Kelvin
+  [5] Fahrenheit para Kelvin
+  [6] Kelvin para Fahrenheit
+  [7] Celsius para Rømer
+  [8] Rømer para Celsius
+========================================
+"""
 
-opcao = int(input("Escolha a opção de conversão:\n1 - Celsius para Fahrenheit\n2 - Fahrenheit para Celsius\n3 - kelvin para celsius\n4 - celsius para kelvin\n5 - Fahrenheit para Kelvin\n6 - Kelvin para Fahrenheit  \nDigite a opção: "))
+print(menu)
+opcao = int(input("Digite a opção desejada: "))
 
 
 
@@ -41,3 +55,13 @@ elif opcao == 6:
     kelvin = float(input("Digite a temperatura em Kelvin: "))
     fahrenheit = (kelvin - 273.15) * 9/5 + 32
     print("A temperatura em Fahrenheit é: {:.2f} °F".format(fahrenheit))
+
+elif opcao == 7:
+    celsius = float(input("Digite a temperatura em Celsius:"))
+    romer = (celsius * 21/40) + 7.5
+    print("A temperatura em Rømer é: {:.2f} °R".format(romer))
+
+elif opcao == 8:
+    romer = float(input("Digite a temperatura em Rømer:"))
+    celsius = (romer - 7.5) * 40/21
+    print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
