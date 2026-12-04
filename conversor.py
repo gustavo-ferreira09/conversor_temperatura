@@ -14,6 +14,8 @@ menu = """
   [8] Rømer para Celsius
   [9] Celsius para Newton
   [10] Newton para Celsius
+  [11] Celsius para Delisle
+  [12] Delisle para Celsius
 ========================================
 """
 
@@ -76,4 +78,14 @@ elif opcao == 9:
 elif opcao == 10:
     newton = float(input("Digite a temperatura em Newton:"))
     celsius = newton * 100/33
+    print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
+
+elif opcao == 11:
+    celsius = float(input("Digite a temperatura em Celsius:"))
+    delisle = (100 - celsius) * 3/2
+    print("A temperatura em Delisle é: {:.2f} °De".format(delisle))
+
+elif opcao == 12:
+    delisle = float(input("Digite a temperatura em Delisle:"))
+    celsius = 100 - (delisle * 2/3)
     print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
