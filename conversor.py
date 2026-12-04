@@ -12,6 +12,8 @@ menu = """
   [6] Kelvin para Fahrenheit
   [7] Celsius para Rømer
   [8] Rømer para Celsius
+  [9] Celsius para Newton
+  [10] Newton para Celsius
 ========================================
 """
 
@@ -64,4 +66,14 @@ elif opcao == 7:
 elif opcao == 8:
     romer = float(input("Digite a temperatura em Rømer:"))
     celsius = (romer - 7.5) * 40/21
+    print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
+
+elif opcao == 9:
+    celsius = float(input("Digite a temperatura em Celsius:"))
+    newton = celsius * 0.33
+    print("A temperatura em Newton é: {:.2f} °N".format(newton))
+
+elif opcao == 10:
+    newton = float(input("Digite a temperatura em Newton:"))
+    celsius = newton * 100/33
     print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
