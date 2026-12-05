@@ -18,8 +18,8 @@ menu = """
   [12] Delisle para Celsius
   [13] Celsius para Réaumur
   [14] Réaumur para Celsius
-  [15] Celsius para Réaumur
-  [16] Réaumur para Celsius
+  [15] Celsius para Rankine     
+  [16] Rankine para Celsius
 ========================================
 """
 
@@ -102,4 +102,14 @@ elif opcao == 13:
 elif opcao == 14:
     reaumur = float(input("Digite a temperatura em Réaumur:"))
     celsius = reaumur * 1,25
+    print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
 
+elif opcao == 15:
+    celsius = float(input("Digite a temperatura em Celsius:"))
+    rankine = (celsius * 9/5) + 491.67
+    print("A temperatura em Rankine é: {:.2f} °R".format(rankine))
+
+elif opcao == 16:
+    rankine = float(input("Digite a temperatura em Rankine:"))
+    celsius = (rankine - 491.67) * 5/9
+    print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
