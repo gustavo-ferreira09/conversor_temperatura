@@ -16,6 +16,10 @@ menu = """
   [10] Newton para Celsius
   [11] Celsius para Delisle
   [12] Delisle para Celsius
+  [13] Celsius para Réaumur
+  [14] Réaumur para Celsius
+  [15] Celsius para Réaumur
+  [16] Réaumur para Celsius
 ========================================
 """
 
@@ -89,3 +93,13 @@ elif opcao == 12:
     delisle = float(input("Digite a temperatura em Delisle:"))
     celsius = 100 - (delisle * 2/3)
     print("A temperatura em Celsius é: {:.2f} °C".format(celsius))
+
+elif opcao == 13:
+    celsius = float(input("Digite a temperatura em Celsius:"))
+    reaumur = celsius * 0.8
+    print("A temperatura em Réaumur é: {:.2f} °Ré".format(reaumur))
+
+elif opcao == 14:
+    reaumur = float(input("Digite a temperatura em Réaumur:"))
+    celsius = reaumur * 1,25
+
